@@ -4,7 +4,9 @@
 
 Directions helps students navigate options across **Engineering, Pure Sciences, Medical & Allied Health, Commerce, Management, Arts & Humanities, Law, Design & Architecture, Mass Communication, Hospitality, Agriculture, and Education** — with curated Indian exam pathways, realistic LPA ranges, free resources (NPTEL, SWAYAM, Unacademy free, official portals), and a structured preparation tracker.
 
-> **Demo Video:** [Watch Demo Video on Google Drive]([https://drive.google.com/file/d/YOUR_DEMO_VIDEO_ID_HERE/view](https://drive.google.com/file/d/1UJB8PpGEDsIkCZvR9qGUXXdGGZeqEAba/view?usp=sharing)) 
+## Demo Video
+
+[Watch the Directions Project Demo](https://drive.google.com/file/d/1UJB8PpGEDsIkCZvR9qGUXXdGGZeqEAba/view?usp=sharing)
 
 ---
 
