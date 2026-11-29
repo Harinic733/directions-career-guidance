@@ -1,0 +1,3491 @@
+{
+  "streams": [
+    {
+      "id": "school-diploma",
+      "name": "School (Class 11–12) & Diploma",
+      "shortName": "Class 11–12 / Diploma",
+      "courses": [
+        {
+          "id": "class-12-science",
+          "name": "Class 11–12 Science (PCM / PCB)",
+          "level": "Class 11-12",
+          "yearOptions": [
+            "Class 11",
+            "Class 12",
+            "Drop / Entrance Year"
+          ],
+          "careerPaths": [
+            {
+              "id": "12sci-btech-jee",
+              "title": "B.Tech / BE via JEE & State CET",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Physics & Maths problem solving",
+                "Analytical speed",
+                "Logical reasoning",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "JEE Main",
+                "JEE Advanced",
+                "BITSAT",
+                "MHT-CET / KCET / WBJEE"
+              ],
+              "typicalLpaRange": "6 - 25 LPA (post-graduation)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "Intense",
+              "prepCost": "INR 5,000 - 80,000 (NCERT + mock tests)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 5 years (incl. degree)",
+              "timeline": [
+                {
+                  "stage": "NCERT Mastery & PYQs",
+                  "duration": "Months 1-6",
+                  "focus": "Finish Class 11-12 Physics, Chemistry, Maths concepts"
+                },
+                {
+                  "stage": "Mock Tests & Revision",
+                  "duration": "Months 7-12",
+                  "focus": "Weekly timed JEE Main/CET papers and error analysis"
+                },
+                {
+                  "stage": "JoSAA / State Counseling",
+                  "duration": "Post-Exam",
+                  "focus": "Shortlist NITs, IIITs, state govt colleges and branches"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NTA Abhyas & NCERT Exemplar",
+                  "searchKeywords": "NCERT Class 11 12 Physics Chemistry Maths PDF NTA Abhyas"
+                },
+                {
+                  "name": "SWAYAM / IIT-PAL Lectures",
+                  "searchKeywords": "SWAYAM IIT PAL Physics Chemistry Maths lectures"
+                },
+                {
+                  "name": "Physics Wallah / Mohit Tyagi Free Playlists",
+                  "searchKeywords": "Mohit Tyagi JEE Maths Physics YouTube playlist"
+                }
+              ]
+            },
+            {
+              "id": "12sci-medical-neet",
+              "title": "MBBS / BDS / AYUSH / Allied Health via NEET UG",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Biology retention & conceptual clarity",
+                "Chemistry accuracy",
+                "Patience for long study cycles",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "NEET UG",
+                "AIIMS Paramedical",
+                "State Nursing Entrance"
+              ],
+              "typicalLpaRange": "6 - 15 LPA (post-graduation)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "Intense",
+              "prepCost": "INR 4,000 - 60,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "5.5 years (MBBS) / 3-4 years (Allied Health)",
+              "timeline": [
+                {
+                  "stage": "NCERT Biology Line-by-Line",
+                  "duration": "Months 1-6",
+                  "focus": "Complete Biology + Organic/Inorganic NCERT thoroughly"
+                },
+                {
+                  "stage": "Full Syllabus Mock Drills",
+                  "duration": "Months 7-12",
+                  "focus": "3-hour OMR simulation and Bio/Chem speed"
+                },
+                {
+                  "stage": "MCC & State Counseling",
+                  "duration": "Post-Result",
+                  "focus": "Evaluate MBBS, BDS, B.Pharm, and B.Sc Nursing seats"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NCERT Biology + Official NTA Portal",
+                  "searchKeywords": "NTA NEET UG official syllabus NCERT Biology"
+                },
+                {
+                  "name": "SWAYAM Biology & Chemistry",
+                  "searchKeywords": "SWAYAM NCERT Biology Class 11 12"
+                }
+              ]
+            },
+            {
+              "id": "12sci-cuet-bsc",
+              "title": "B.Sc / Integrated M.Sc Research (CUET, IISER, NISER)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Scientific curiosity",
+                "Experimental reasoning",
+                "Quantitative aptitude",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "IAT (IISER Aptitude Test)",
+                "NEST",
+                "CUET UG"
+              ],
+              "typicalLpaRange": "5 - 14 LPA (research / analytics post-PG)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 5 years",
+              "timeline": [
+                {
+                  "stage": "Core Concept Depth",
+                  "duration": "Months 1-4",
+                  "focus": "Strengthen fundamentals across 4 science subjects"
+                },
+                {
+                  "stage": "IAT / CUET Practice",
+                  "duration": "Months 5-8",
+                  "focus": "Solve past IISER and CUET domain papers"
+                },
+                {
+                  "stage": "University Admissions",
+                  "duration": "Post-Exam",
+                  "focus": "Apply to DU, BHU, IISERs, and central universities"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Basic Sciences",
+                  "searchKeywords": "NPTEL foundational physics mathematics chemistry"
+                },
+                {
+                  "name": "CUET Samarth Official Portal",
+                  "searchKeywords": "CUET UG Samarth official syllabus past papers"
+                }
+              ]
+            },
+            {
+              "id": "12sci-nda-defence",
+              "title": "Officer Entry in Armed Forces (NDA / TES)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Mathematics & GAT",
+                "Physical fitness",
+                "Leadership & SSB communication",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "UPSC NDA & NA",
+                "10+2 B.Tech Technical Entry Scheme (TES)"
+              ],
+              "typicalLpaRange": "10 - 14 LPA (Pay Level 10 + allowances)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 3,000 - 20,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 years (paid training + commission)",
+              "timeline": [
+                {
+                  "stage": "Written Exam Prep",
+                  "duration": "Months 1-5",
+                  "focus": "NDA Maths + General Ability Test (English, GK, Science)"
+                },
+                {
+                  "stage": "Physical & OIR Prep",
+                  "duration": "Months 6-8",
+                  "focus": "Running, stamina, and psychological test awareness"
+                },
+                {
+                  "stage": "5-Day SSB Interview",
+                  "duration": "Post-Written",
+                  "focus": "GTO tasks, personal interview, and medicals"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "UPSC Official NDA Archive",
+                  "searchKeywords": "UPSC NDA previous year question papers official"
+                },
+                {
+                  "name": "Join Indian Army / SSB Guidance",
+                  "searchKeywords": "NDA SSB interview preparation official guidelines"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "class-12-commerce-arts",
+          "name": "Class 11–12 Commerce / Humanities",
+          "level": "Class 11-12",
+          "yearOptions": [
+            "Class 11",
+            "Class 12",
+            "Drop / Entrance Year"
+          ],
+          "careerPaths": [
+            {
+              "id": "12ca-cuet-ug",
+              "title": "Top Central Univ UG (B.Com Hons / BA Eco / Pol Sci via CUET)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "NCERT domain mastery",
+                "Reading comprehension",
+                "General test reasoning",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "CUET UG",
+                "IPMAT (IIM Indore/Rohtak)",
+                "SET / NPAT"
+              ],
+              "typicalLpaRange": "5 - 14 LPA (post-UG placements)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 4 years",
+              "timeline": [
+                {
+                  "stage": "Board + CUET Sync",
+                  "duration": "Months 1-4",
+                  "focus": "Align Class 12 NCERT subjects with CUET MCQs"
+                },
+                {
+                  "stage": "Language & General Test",
+                  "duration": "Months 5-6",
+                  "focus": "Timed English comprehension and quantitative aptitude"
+                },
+                {
+                  "stage": "DU CSAS / IIM Counseling",
+                  "duration": "Post-Result",
+                  "focus": "Rank college-course preferences strategically"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NCERT Official Textbooks & CUET Portal",
+                  "searchKeywords": "NCERT Class 12 Accountancy Economics Political Science CUET"
+                },
+                {
+                  "name": "SWAYAM School Courses",
+                  "searchKeywords": "SWAYAM NIOS NCERT Class 12 commerce humanities"
+                }
+              ]
+            },
+            {
+              "id": "12ca-clat-law",
+              "title": "5-Year Integrated Law (BA LLB / BBA LLB via CLAT)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Critical reading speed",
+                "Legal reasoning",
+                "Current affairs synthesis",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "CLAT UG",
+                "AILET",
+                "MH CET Law",
+                "SLAT"
+              ],
+              "typicalLpaRange": "7 - 18 LPA (NLUs / corporate law)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 5,000 - 30,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "5 years",
+              "timeline": [
+                {
+                  "stage": "Reading & Legal Basics",
+                  "duration": "Months 1-4",
+                  "focus": "Daily newspaper editorials + passage-based reasoning"
+                },
+                {
+                  "stage": "Current Affairs & Quant",
+                  "duration": "Months 5-7",
+                  "focus": "Monthly GK compendiums + data interpretation"
+                },
+                {
+                  "stage": "CLAT Mock Marathon",
+                  "duration": "Months 8-9",
+                  "focus": "Full 120-minute passage-heavy mock tests"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Consortium of NLUs Official Sample Papers",
+                  "searchKeywords": "Consortium of NLUs CLAT official sample papers"
+                },
+                {
+                  "name": "PRS India Legislative Briefs",
+                  "searchKeywords": "PRS Legislative Research India bills summary"
+                }
+              ]
+            },
+            {
+              "id": "12ca-ca-foundation",
+              "title": "Chartered Accountancy Early Start (CA Foundation)",
+              "type": "Professional certification",
+              "requiredSkills": [
+                "Accounting discipline",
+                "Business law interpretation",
+                "Numerical accuracy",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "ICAI CA Foundation",
+                "CS CSEET",
+                "CMA Foundation"
+              ],
+              "typicalLpaRange": "8 - 14 LPA (upon CA qualification)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 10,000 - 30,000 (ICAI registration + modules)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 4.5 years (incl. articleship)",
+              "timeline": [
+                {
+                  "stage": "ICAI Study Modules",
+                  "duration": "Months 1-4",
+                  "focus": "Accounting, Business Laws, Quantitative Aptitude, Economics"
+                },
+                {
+                  "stage": "RTP & MTP Practice",
+                  "duration": "Months 5-6",
+                  "focus": "Solve ICAI Revision Test Papers and Mock Papers"
+                },
+                {
+                  "stage": "Register for CA Inter",
+                  "duration": "Post-Pass",
+                  "focus": "Pair with B.Com for dual degree safety"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "ICAI BOS Knowledge Portal (Free)",
+                  "searchKeywords": "ICAI BOS knowledge portal CA Foundation free lectures"
+                },
+                {
+                  "name": "CA Parag Gupta / Grooming Education",
+                  "searchKeywords": "ICAI CA Foundation free accounts law YouTube"
+                }
+              ]
+            },
+            {
+              "id": "12ca-design-nift",
+              "title": "Design & Fashion Pathways (NID / NIFT / UCEED)",
+              "type": "Creative or freelance",
+              "requiredSkills": [
+                "Visual observation",
+                "Sketching & ideation",
+                "Spatial & creative thinking",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "UCEED",
+                "NID DAT",
+                "NIFT Entrance"
+              ],
+              "typicalLpaRange": "5 - 14 LPA",
+              "preparationTimeMonths": 8,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 25,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 years",
+              "timeline": [
+                {
+                  "stage": "Sketching & Design Aptitude",
+                  "duration": "Months 1-4",
+                  "focus": "Daily perspective drawing, observation & visual puzzles"
+                },
+                {
+                  "stage": "Past Paper Timed Practice",
+                  "duration": "Months 5-7",
+                  "focus": "Solve UCEED Part A/B and NID DAT papers"
+                },
+                {
+                  "stage": "Studio Test & Portfolio",
+                  "duration": "Month 8",
+                  "focus": "3D material handling and creative storytelling"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "IIT Bombay UCEED Official Archive",
+                  "searchKeywords": "UCEED IIT Bombay previous year question papers"
+                },
+                {
+                  "name": "NPTEL Design Thinking",
+                  "searchKeywords": "NPTEL Design Thinking IIT Madras"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "polytechnic-diploma",
+          "name": "Polytechnic Diploma (Engineering / Tech)",
+          "level": "Diploma",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)"
+          ],
+          "careerPaths": [
+            {
+              "id": "dip-lateral-btech",
+              "title": "Lateral Entry B.Tech (2nd Year Direct Admission)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Engineering Maths basics",
+                "Core branch fundamentals",
+                "CET exam speed",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "State Lateral Entry ECET / LEET / JELET",
+                "CUET / University LEET"
+              ],
+              "typicalLpaRange": "4.5 - 12 LPA (post-B.Tech)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 12,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 years (post-diploma B.Tech)",
+              "timeline": [
+                {
+                  "stage": "Diploma Core + Maths",
+                  "duration": "Months 1-3",
+                  "focus": "Revise Engineering Mathematics and core branch subjects"
+                },
+                {
+                  "stage": "LEET / ECET Past Papers",
+                  "duration": "Months 4-6",
+                  "focus": "Practice state lateral entry MCQs"
+                },
+                {
+                  "stage": "Counseling & Branch Upgrade",
+                  "duration": "Post-Exam",
+                  "focus": "Target top state govt engineering colleges"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL & SWAYAM Diploma / Core Engineering",
+                  "searchKeywords": "SWAYAM AICTE diploma engineering lectures"
+                },
+                {
+                  "name": "Gate Smashers / Neso Academy",
+                  "searchKeywords": "Neso Academy engineering basics YouTube"
+                }
+              ]
+            },
+            {
+              "id": "dip-ssc-je-psu",
+              "title": "Junior Engineer (SSC JE / RRB JE / State JE)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Core diploma technical accuracy",
+                "Reasoning & General Awareness",
+                "Numerical speed",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "SSC JE",
+                "RRB JE",
+                "State Electricity Board / PWD JE"
+              ],
+              "typicalLpaRange": "5.5 - 8.5 LPA (Level 6 Govt Pay)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 3,000 - 15,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "9 - 14 months",
+              "timeline": [
+                {
+                  "stage": "Technical Subject Notes",
+                  "duration": "Months 1-5",
+                  "focus": "Complete diploma-level core engineering syllabus"
+                },
+                {
+                  "stage": "Paper 1 & 2 Test Series",
+                  "duration": "Months 6-9",
+                  "focus": "CBT mock drills for reasoning, GK, and technical MCQs"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SSC Official Syllabus & Previous Papers",
+                  "searchKeywords": "SSC JE official syllabus previous year papers"
+                },
+                {
+                  "name": "Unacademy Free SSC JE Classes",
+                  "searchKeywords": "Unacademy free SSC JE technical preparation"
+                }
+              ]
+            },
+            {
+              "id": "dip-industry-technician",
+              "title": "Industrial Technician / Apprenticeship / Junior Developer",
+              "type": "Private job",
+              "requiredSkills": [
+                "Hands-on CAD/PLC/Coding skills",
+                "Troubleshooting",
+                "Workshop & safety compliance",
+                "Board / core syllabus clarity",
+                "Formula & concept retention"
+              ],
+              "keyExams": [
+                "NATS Apprenticeship Portal",
+                "Company Technical Trade Tests"
+              ],
+              "typicalLpaRange": "2.8 - 5.5 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Practical Portfolio / Cert",
+                  "duration": "Month 1",
+                  "focus": "Build 2 hands-on projects (AutoCAD/IoT/Web)"
+                },
+                {
+                  "stage": "NATS & Campus Drives",
+                  "duration": "Months 2-3",
+                  "focus": "Apply via NATS, Maruti/L&T/Tata Motors & local SMEs"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NATS Official Apprenticeship Portal",
+                  "searchKeywords": "NATS national apprenticeship training scheme India"
+                },
+                {
+                  "name": "Skill India Digital (Free Courses)",
+                  "searchKeywords": "Skill India Digital free technical courses"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering & Technology",
+      "shortName": "Engineering",
+      "courses": [
+        {
+          "id": "btech-any",
+          "name": "B.Tech / BE (Any Branch)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1 (Sem 1-2)",
+            "Year 2 (Sem 3-4)",
+            "Year 3 (Sem 5-6)",
+            "Year 4 (Sem 7-8)"
+          ],
+          "careerPaths": [
+            {
+              "id": "eng-sde",
+              "title": "Software Development Engineer (SDE)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Data Structures & Algorithms",
+                "CS Core (OS, DBMS, CN)",
+                "Full-stack or Backend project",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "Company OAs (LeetCode-style)",
+                "TCS CodeVita / HackWithInfy",
+                "GATE CS (optional)"
+              ],
+              "typicalLpaRange": "6 - 24 LPA (Service Prime to Product)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 0 - 5,000 (Free sheets & platforms)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "6 - 12 months",
+              "timeline": [
+                {
+                  "stage": "Language & DSA Foundations",
+                  "duration": "Months 1-3",
+                  "focus": "C++/Java/Python + Arrays, Strings, Recursion, Trees"
+                },
+                {
+                  "stage": "Projects & CS Core",
+                  "duration": "Months 4-6",
+                  "focus": "Build 2 deployed apps + revise OS, DBMS, SQL"
+                },
+                {
+                  "stage": "Mock OAs & Interviews",
+                  "duration": "Months 7-9",
+                  "focus": "Timed contests + campus/off-campus referrals"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Striver's A2Z DSA Sheet (takeUforward)",
+                  "searchKeywords": "Striver A2Z DSA sheet takeUforward"
+                },
+                {
+                  "name": "GeeksforGeeks CS Core Notes",
+                  "searchKeywords": "GeeksforGeeks Last Minute Notes OS DBMS CN"
+                },
+                {
+                  "name": "NPTEL Programming & Algorithms",
+                  "searchKeywords": "NPTEL Design and Analysis of Algorithms"
+                }
+              ]
+            },
+            {
+              "id": "eng-core",
+              "title": "Core Engineering (Mechanical / Electrical / Civil / ECE)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Core branch domain mastery",
+                "CAD / MATLAB / Embedded / PLC tools",
+                "Industrial internship",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "Company Technical Tests (L&T, Tata, Siemens, Bosch, Qualcomm)",
+                "AMCAT"
+              ],
+              "typicalLpaRange": "4 - 11 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Core Theory + Software Tool",
+                  "duration": "Months 1-3",
+                  "focus": "Learn SolidWorks/AutoCAD/Verilog/MATLAB + core subjects"
+                },
+                {
+                  "stage": "Vocational Plant Training",
+                  "duration": "Months 4-5",
+                  "focus": "Complete a 4-6 week industrial project or lab prototype"
+                },
+                {
+                  "stage": "GET Hiring Drives",
+                  "duration": "Month 6+",
+                  "focus": "Target Graduate Engineer Trainee (GET) roles"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Core Engineering Courses",
+                  "searchKeywords": "NPTEL Mechanical Electrical ECE Civil IIT courses"
+                },
+                {
+                  "name": "Neso Academy / Gate Academy",
+                  "searchKeywords": "Neso Academy digital electronics signals systems"
+                }
+              ]
+            },
+            {
+              "id": "eng-gate-psu",
+              "title": "GATE + M.Tech (IIT/IISc) or PSU Maharatna Jobs",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Deep conceptual problem solving",
+                "Engineering Mathematics",
+                "3-hour exam stamina",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "GATE (CS/EC/EE/ME/CE)",
+                "BARC OCES",
+                "ISRO ICRB"
+              ],
+              "typicalLpaRange": "12 - 22 LPA (PSU / post-M.Tech IIT)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "Intense",
+              "prepCost": "INR 5,000 - 25,000 (Test series + NPTEL/free notes)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "12 - 24 months",
+              "timeline": [
+                {
+                  "stage": "Core Subjects + Engg Maths",
+                  "duration": "Months 1-6",
+                  "focus": "Cover 100% syllabus with short notes"
+                },
+                {
+                  "stage": "20-Year PYQ Solving",
+                  "duration": "Months 7-9",
+                  "focus": "Solve topic-wise GATE previous year questions"
+                },
+                {
+                  "stage": "Full-Length Mock Series",
+                  "duration": "Months 10-12",
+                  "focus": "Weekly 3-hour CBT mocks + PSU interview prep"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL GATE Portal & IIT Lectures",
+                  "searchKeywords": "NPTEL GATE preparation portal video lectures"
+                },
+                {
+                  "name": "GATE Overflow / GeeksforGeeks GATE",
+                  "searchKeywords": "GATE Overflow previous year solutions"
+                }
+              ]
+            },
+            {
+              "id": "eng-upsc-ese",
+              "title": "UPSC Engineering Services (IES / ESE)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Conventional descriptive writing",
+                "Broad engineering breadth",
+                "Current engineering ethics & GS",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "UPSC ESE Prelims",
+                "UPSC ESE Mains",
+                "Personality Test"
+              ],
+              "typicalLpaRange": "11 - 15 LPA (Group A Gazetted + perks)",
+              "preparationTimeMonths": 15,
+              "prepEffort": "Intense",
+              "prepCost": "INR 10,000 - 40,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "18 - 24 months",
+              "timeline": [
+                {
+                  "stage": "GS + Engineering Aptitude",
+                  "duration": "Months 1-4",
+                  "focus": "Paper 1 ethics, project management, standards + core"
+                },
+                {
+                  "stage": "Prelims + Conventional Practice",
+                  "duration": "Months 5-11",
+                  "focus": "Answer writing practice for 300-mark Mains papers"
+                },
+                {
+                  "stage": "Interview Readiness",
+                  "duration": "Months 12-15",
+                  "focus": "DAF analysis and technical board mocks"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "UPSC Official ESE Syllabus & Archive",
+                  "searchKeywords": "UPSC Engineering Services Examination official syllabus papers"
+                },
+                {
+                  "name": "NPTEL Core Engineering",
+                  "searchKeywords": "NPTEL Civil Mechanical Electrical engineering"
+                }
+              ]
+            },
+            {
+              "id": "eng-mba-cat",
+              "title": "MBA via CAT / XAT (Consulting, Finance, PM)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Quantitative Aptitude",
+                "Data Interpretation & LR",
+                "Verbal Reading Comprehension",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "CAT",
+                "XAT",
+                "SNAP",
+                "NMAT"
+              ],
+              "typicalLpaRange": "15 - 32 LPA (Tier 1/2 IIMs & B-schools)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 8,000 - 30,000 (Mock test series)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2.5 - 3 years (incl. MBA)",
+              "timeline": [
+                {
+                  "stage": "VARC, DILR & Quant Basics",
+                  "duration": "Months 1-4",
+                  "focus": "Daily editorial reading + arithmetic/algebra + puzzle sets"
+                },
+                {
+                  "stage": "Sectional & Full Mocks",
+                  "duration": "Months 5-8",
+                  "focus": "25+ timed CAT mocks with percentile analysis"
+                },
+                {
+                  "stage": "WAT / PI Preparation",
+                  "duration": "Month 9+",
+                  "focus": "Current affairs, academics, and leadership stories"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Rodha / Cracku Free CAT Prep",
+                  "searchKeywords": "Rodha CAT Quant DILR free YouTube playlist"
+                },
+                {
+                  "name": "Aeon Essays (Daily VARC Reading)",
+                  "searchKeywords": "Aeon essays reading for CAT VARC"
+                }
+              ]
+            },
+            {
+              "id": "eng-startups",
+              "title": "Startups & Entrepreneurship (Builder / Founding Engineer)",
+              "type": "Entrepreneurship",
+              "requiredSkills": [
+                "Rapid MVP building",
+                "Customer discovery",
+                "Full-stack / AI prototyping",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "No exam — Portfolio, Hackathons (SIH), YC/Campus Incubators"
+              ],
+              "typicalLpaRange": "6 - 20 LPA (early startup) or Equity-led",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 0 - 10,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "2 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Ship 2 Public MVPs",
+                  "duration": "Months 1-2",
+                  "focus": "Solve a real local/campus problem and launch to users"
+                },
+                {
+                  "stage": "Hackathons & Startup Internships",
+                  "duration": "Months 3-4",
+                  "focus": "Participate in SIH or intern at seed-stage startups"
+                },
+                {
+                  "stage": "Incubator / Angel Pitch",
+                  "duration": "Months 5-6",
+                  "focus": "Apply to IIT/college incubators, DST NIDHI, or Wellfound"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Startup India Learning Program (Free)",
+                  "searchKeywords": "Startup India Learning Program free certificate"
+                },
+                {
+                  "name": "Y Combinator Startup School",
+                  "searchKeywords": "Y Combinator Startup School free lectures"
+                }
+              ]
+            },
+            {
+              "id": "eng-data-cloud",
+              "title": "Data Engineering & Cloud / DevOps Engineer",
+              "type": "Private job",
+              "requiredSkills": [
+                "SQL & Python",
+                "Linux, Docker & Cloud (AWS/GCP)",
+                "ETL pipelines",
+                "Technical documentation & Git",
+                "System/design debugging"
+              ],
+              "keyExams": [
+                "AWS Cloud Practitioner / SAA",
+                "Google Cloud ACE"
+              ],
+              "typicalLpaRange": "7 - 18 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 12,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Linux, SQL & Python",
+                  "duration": "Months 1-2",
+                  "focus": "Master SQL window functions, Bash, and Python scripting"
+                },
+                {
+                  "stage": "Cloud & Containers",
+                  "duration": "Months 3-4",
+                  "focus": "Build Dockerized pipeline on AWS Free Tier"
+                },
+                {
+                  "stage": "Certification & Applications",
+                  "duration": "Months 5-6",
+                  "focus": "Complete cloud certification and apply off-campus"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Cloud Computing",
+                  "searchKeywords": "NPTEL Cloud Computing IIT Kharagpur"
+                },
+                {
+                  "name": "freeCodeCamp AWS & Data Engineering",
+                  "searchKeywords": "freeCodeCamp AWS Cloud Practitioner Python SQL"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Pure & Applied Sciences",
+      "shortName": "Science",
+      "courses": [
+        {
+          "id": "bsc-pcm",
+          "name": "B.Sc (PCM / Physics / Chemistry / Maths)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)"
+          ],
+          "careerPaths": [
+            {
+              "id": "sci-msc-net",
+              "title": "M.Sc (IIT JAM) + CSIR NET Research & PhD",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Theoretical rigor",
+                "Lab / mathematical proof skills",
+                "Academic reading",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "IIT JAM",
+                "CUET PG",
+                "CSIR-UGC NET",
+                "GATE"
+              ],
+              "typicalLpaRange": "4.5 - 12 LPA (JRF stipend INR 37k/mo -> Research/Prof)",
+              "preparationTimeMonths": 10,
+              "prepEffort": "High",
+              "prepCost": "INR 3,000 - 18,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2 - 5 years (PG / JRF)",
+              "timeline": [
+                {
+                  "stage": "IIT JAM Core Syllabus",
+                  "duration": "Months 1-6",
+                  "focus": "Master undergraduate honors syllabus for JAM/CUET PG"
+                },
+                {
+                  "stage": "M.Sc Admission & Summer Research",
+                  "duration": "Months 7-10",
+                  "focus": "Apply for IASc/JNCASR SRFP summer fellowships"
+                },
+                {
+                  "stage": "CSIR NET JRF",
+                  "duration": "During M.Sc",
+                  "focus": "Clear NET for funded PhD or Assistant Professor eligibility"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL & SWAYAM B.Sc/M.Sc Courses",
+                  "searchKeywords": "NPTEL IIT JAM Physics Chemistry Mathematics"
+                },
+                {
+                  "name": "CSIR HRDG Official Syllabus",
+                  "searchKeywords": "CSIR NET official syllabus previous papers"
+                }
+              ]
+            },
+            {
+              "id": "sci-data-science",
+              "title": "Data Science & Analytics",
+              "type": "Private job",
+              "requiredSkills": [
+                "Probability & Linear Algebra",
+                "Python (Pandas, Scikit-learn)",
+                "SQL & Power BI",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "IIT Madras BS Data Science (optional)",
+                "Company Analytics Tests"
+              ],
+              "typicalLpaRange": "5 - 14 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 10,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "5 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Python + SQL Analytics",
+                  "duration": "Months 1-2",
+                  "focus": "Leverage Maths/Stats degree to master Pandas & SQL"
+                },
+                {
+                  "stage": "ML & BI Portfolio",
+                  "duration": "Months 3-4",
+                  "focus": "Build 3 projects on Indian open datasets (Kaggle/data.gov.in)"
+                },
+                {
+                  "stage": "Analytics Applications",
+                  "duration": "Months 5-6",
+                  "focus": "Target Fractal, Tiger Analytics, ZS, and fintech analysts"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "freeCodeCamp Data Analysis with Python",
+                  "searchKeywords": "freeCodeCamp data analysis with python"
+                },
+                {
+                  "name": "CampusX / Codebasics Analytics",
+                  "searchKeywords": "Codebasics data science SQL Power BI playlist"
+                }
+              ]
+            },
+            {
+              "id": "sci-teaching-bed",
+              "title": "School / Coaching Educator (B.Ed + CTET/TGT/PGT)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Clear pedagogy",
+                "NCERT subject mastery",
+                "Classroom communication",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "CUET B.Ed / State B.Ed CET",
+                "CTET",
+                "KVS / NVS / DSSSB TGT-PGT"
+              ],
+              "typicalLpaRange": "4.5 - 9.5 LPA (Govt TGT/PGT or EdTech)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 40,000 (B.Ed fees vary by state)",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 years (after B.Ed)",
+              "timeline": [
+                {
+                  "stage": "B.Ed Entrance & Admission",
+                  "duration": "Months 1-3",
+                  "focus": "Clear state or central B.Ed entrance"
+                },
+                {
+                  "stage": "CTET Qualification",
+                  "duration": "During B.Ed",
+                  "focus": "Clear CTET Paper II (Maths & Science)"
+                },
+                {
+                  "stage": "KVS / State Recruitment",
+                  "duration": "Post-B.Ed",
+                  "focus": "Apply to Kendriya Vidyalaya, Navodaya, or private schools"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SWAYAM ARPIT & Pedagogy Courses",
+                  "searchKeywords": "SWAYAM B.Ed pedagogy science teaching"
+                },
+                {
+                  "name": "Let's LEARN (Himanshi Singh) CTET",
+                  "searchKeywords": "Lets LEARN CTET Science Maths pedagogy"
+                }
+              ]
+            },
+            {
+              "id": "sci-defence",
+              "title": "Defence Officer (CDS / AFCAT)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Elementary Maths & GK",
+                "English comprehension",
+                "SSB leadership & fitness",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "UPSC CDS",
+                "AFCAT",
+                "INET"
+              ],
+              "typicalLpaRange": "10 - 14 LPA (Commissioned Officer)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "12 - 18 months",
+              "timeline": [
+                {
+                  "stage": "CDS / AFCAT Written",
+                  "duration": "Months 1-5",
+                  "focus": "Cover Maths, English, and General Knowledge"
+                },
+                {
+                  "stage": "SSB & Medicals",
+                  "duration": "Months 6-8",
+                  "focus": "Practice psychological tests, group discussions, and fitness"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "UPSC CDS Official Archive",
+                  "searchKeywords": "UPSC CDS previous year question papers official"
+                },
+                {
+                  "name": "AFCAT CDAC Official Syllabus",
+                  "searchKeywords": "AFCAT official model question papers CDAC"
+                }
+              ]
+            },
+            {
+              "id": "sci-banking",
+              "title": "Banking & Insurance Officer (IBPS PO / SBI PO / RBI)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Fast Quant & DI",
+                "Logical puzzles",
+                "Banking awareness & English",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "IBPS PO",
+                "SBI PO",
+                "SSC CGL",
+                "LIC AAO"
+              ],
+              "typicalLpaRange": "7 - 12 LPA (PO starting CTC)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "8 - 12 months",
+              "timeline": [
+                {
+                  "stage": "Prelims Speed Building",
+                  "duration": "Months 1-3",
+                  "focus": "Calculation speed, seating puzzles, reading comprehension"
+                },
+                {
+                  "stage": "Mains & Banking GK",
+                  "duration": "Months 4-6",
+                  "focus": "High-level DI + 6 months RBI/financial news"
+                },
+                {
+                  "stage": "Interview & GD",
+                  "duration": "Months 7-8",
+                  "focus": "Banking terminology and personal interview prep"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "RBI Official Financial Education",
+                  "searchKeywords": "RBI financial literacy official India"
+                },
+                {
+                  "name": "Unacademy / Adda247 Free Banking Playlists",
+                  "searchKeywords": "IBPS PO SBI PO free Quant Reasoning YouTube"
+                }
+              ]
+            },
+            {
+              "id": "sci-actuarial",
+              "title": "Actuarial Science & Risk Modeling (IAI ACET)",
+              "type": "Professional certification",
+              "requiredSkills": [
+                "Advanced Probability & Stats",
+                "Financial Mathematics",
+                "R / Python / Excel",
+                "Experimental & statistical reasoning",
+                "Scientific writing"
+              ],
+              "keyExams": [
+                "IAI ACET",
+                "CT / CS / CM Actuarial Papers"
+              ],
+              "typicalLpaRange": "7 - 18 LPA (early papers to Fellow)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 15,000 - 45,000 (IAI exam fees)",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "9 - 14 months (after 2-3 papers)",
+              "timeline": [
+                {
+                  "stage": "Clear ACET Entrance",
+                  "duration": "Months 1-3",
+                  "focus": "Statistics, Calculus, Data Interpretation"
+                },
+                {
+                  "stage": "Clear CS1 & CM1 Papers",
+                  "duration": "Months 4-9",
+                  "focus": "Apply for actuarial analyst roles at insurers/consultancies"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Institute of Actuaries of India (IAI) Syllabus",
+                  "searchKeywords": "Institute of Actuaries of India ACET syllabus sample papers"
+                },
+                {
+                  "name": "NPTEL Probability & Statistics",
+                  "searchKeywords": "NPTEL Probability and Statistics IIT"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "Medical & Allied Health",
+      "shortName": "Medical & Health",
+      "courses": [
+        {
+          "id": "medical-health",
+          "name": "B.Sc Life Sciences / MBBS / BDS / Pharmacy / Nursing",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1-2",
+            "Year 3",
+            "Final Year / Internship",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "med-neet-pg",
+              "title": "NEET PG / INI-CET / M.Pharm Specialization",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Clinical case correlation",
+                "High-volume medical recall",
+                "MCQ accuracy",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy"
+              ],
+              "keyExams": [
+                "NEET PG / NExT",
+                "INI-CET",
+                "GPAT (for M.Pharm)",
+                "AIIMS M.Sc Nursing"
+              ],
+              "typicalLpaRange": "12 - 30 LPA (post-MD/MS specialization)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "Intense",
+              "prepCost": "INR 10,000 - 60,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "3 years PG residency (paid stipend)",
+              "timeline": [
+                {
+                  "stage": "19-Subject / Core First Pass",
+                  "duration": "Months 1-6",
+                  "focus": "Build concise notes alongside internship/final year"
+                },
+                {
+                  "stage": "Grand Tests & Q-Bank",
+                  "duration": "Months 7-10",
+                  "focus": "Clinical vignette MCQs and image-based questions"
+                },
+                {
+                  "stage": "Rapid Revision & Counseling",
+                  "duration": "Months 11-12",
+                  "focus": "3 rapid revisions prior to exam"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL / SWAYAM Biomedical & Pharmacy",
+                  "searchKeywords": "SWAYAM pharmacology microbiology biochemistry courses"
+                },
+                {
+                  "name": "NBEMS Official Notices & Mock",
+                  "searchKeywords": "NBEMS NEET PG official website demo test"
+                }
+              ]
+            },
+            {
+              "id": "med-clinical",
+              "title": "Clinical Practice / Staff Nurse / Duty Medical Officer",
+              "type": "Private job",
+              "requiredSkills": [
+                "Patient care & bedside manner",
+                "Emergency triage",
+                "Clinical documentation",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy"
+              ],
+              "keyExams": [
+                "NORCET (AIIMS Nursing)",
+                "State Medical/Dental/Nursing Council Reg"
+              ],
+              "typicalLpaRange": "4 - 11 LPA (Private Hospitals to AIIMS NORCET)",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 10,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "1 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Council Registration & ACLS/BLS",
+                  "duration": "Month 1",
+                  "focus": "Complete registration and emergency life support cert"
+                },
+                {
+                  "stage": "Hospital / NORCET Applications",
+                  "duration": "Months 2-4",
+                  "focus": "Apply to corporate chains (Apollo, Fortis) or NORCET"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "AIIMS NORCET Official Portal",
+                  "searchKeywords": "AIIMS NORCET official syllabus pattern"
+                },
+                {
+                  "name": "WHO OpenWHO Free Clinical Courses",
+                  "searchKeywords": "OpenWHO free clinical public health certificates"
+                }
+              ]
+            },
+            {
+              "id": "med-public-health",
+              "title": "Public Health (MPH) & Epidemiology (WHO / ICMR / NGOs)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Biostatistics & Epidemiology",
+                "Health policy analysis",
+                "Community survey design",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy"
+              ],
+              "keyExams": [
+                "CUET PG",
+                "TISSNET / CAT (TISS MPH)",
+                "SCTIMST / NIMHANS Entrance"
+              ],
+              "typicalLpaRange": "5 - 12 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 3,000 - 20,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 years (MPH)",
+              "timeline": [
+                {
+                  "stage": "Epidemiology & Stats Prep",
+                  "duration": "Months 1-3",
+                  "focus": "Learn basic biostatistics and Indian health schemes (NHM)"
+                },
+                {
+                  "stage": "MPH Entrances & SOP",
+                  "duration": "Months 4-6",
+                  "focus": "Apply to TISS, IIPH, ICMR-NIE, and Manipal"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "ICMR-NIE NPTEL Epidemiology",
+                  "searchKeywords": "NPTEL ICMR NIE Health Research Fundamentals"
+                },
+                {
+                  "name": "NHSRC India Official Reports",
+                  "searchKeywords": "NHSRC National Health Mission India reports"
+                }
+              ]
+            },
+            {
+              "id": "med-pharma-rd",
+              "title": "Pharma R&D, Regulatory Affairs & Pharmacovigilance",
+              "type": "Private job",
+              "requiredSkills": [
+                "ICH-GCP guidelines",
+                "Drug safety & regulatory documentation",
+                "Lab instrumentation (HPLC)",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy"
+              ],
+              "keyExams": [
+                "Company Screening (Sun Pharma, Cipla, Dr. Reddy's, IQVIA, Parexel)"
+              ],
+              "typicalLpaRange": "4 - 9.5 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "GCP & Regulatory Basics",
+                  "duration": "Months 1-2",
+                  "focus": "Study CDSCO, USFDA guidelines & Pharmacovigilance ICSR"
+                },
+                {
+                  "stage": "CRO & Pharma Applications",
+                  "duration": "Months 3-4",
+                  "focus": "Target IQVIA, Accenture Life Sciences, TCS Life Sciences"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "CDSCO Official Guidelines",
+                  "searchKeywords": "CDSCO India clinical trials regulatory guidelines"
+                },
+                {
+                  "name": "SWAYAM Pharmaceutical Sciences",
+                  "searchKeywords": "SWAYAM pharmacy regulatory affairs course"
+                }
+              ]
+            },
+            {
+              "id": "med-hospital-admin",
+              "title": "Hospital & Healthcare Management (MHA / MBA Healthcare)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Healthcare operations & NABH quality",
+                "Financial budgeting",
+                "Team coordination",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy"
+              ],
+              "keyExams": [
+                "CAT / CMAT / XAT",
+                "TISS / IIHMR / Symbiosis SNAP"
+              ],
+              "typicalLpaRange": "6 - 14 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 25,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "6 - 24 months",
+              "timeline": [
+                {
+                  "stage": "NABH & Management Basics",
+                  "duration": "Months 1-3",
+                  "focus": "Understand hospital operations, insurance TPA, and quality"
+                },
+                {
+                  "stage": "MHA Entrance or Trainee Roles",
+                  "duration": "Months 4-6",
+                  "focus": "Apply to IIHMR, TISS, Apollo Medvarsity, or Max Healthcare"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NABH Official Accreditation Standards",
+                  "searchKeywords": "NABH hospital standards overview India"
+                },
+                {
+                  "name": "NPTEL Healthcare Operations",
+                  "searchKeywords": "NPTEL healthcare operations management"
+                }
+              ]
+            },
+            {
+              "id": "med-upsc-cms",
+              "title": "UPSC Combined Medical Services (CMS) / Govt Medical Officer",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Medicine, Surgery, Pediatrics, PSM accuracy",
+                "Objective test speed",
+                "Clinical case interpretation",
+                "Medical ethics & patient empathy",
+                "High-volume recall & revision"
+              ],
+              "keyExams": [
+                "UPSC CMS (for MBBS)",
+                "State PSC Medical Officer"
+              ],
+              "typicalLpaRange": "11 - 15 LPA (Central Health Services + NPA)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 3,000 - 15,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "10 - 14 months",
+              "timeline": [
+                {
+                  "stage": "Paper 1 & 2 Revision",
+                  "duration": "Months 1-5",
+                  "focus": "Focus on General Medicine, Pediatrics, Surgery, OBG, PSM"
+                },
+                {
+                  "stage": "PYQs & Interview",
+                  "duration": "Months 6-8",
+                  "focus": "Solve 10 years UPSC CMS papers + clinical board prep"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "UPSC CMS Official Previous Papers",
+                  "searchKeywords": "UPSC CMS official previous year question papers"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "commerce",
+      "name": "Commerce, Accounting & Finance",
+      "shortName": "Commerce",
+      "courses": [
+        {
+          "id": "bcom",
+          "name": "B.Com / B.Com (Hons)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)"
+          ],
+          "careerPaths": [
+            {
+              "id": "com-ca",
+              "title": "Chartered Accountant (CA)",
+              "type": "Professional certification",
+              "requiredSkills": [
+                "Direct & Indirect Tax (GST)",
+                "Financial Reporting & Audit",
+                "Consistent discipline",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "ICAI CA Intermediate",
+                "CA Final"
+              ],
+              "typicalLpaRange": "9 - 18 LPA (Fresher CA; Big 4 / Corporate)",
+              "preparationTimeMonths": 36,
+              "prepEffort": "Intense",
+              "prepCost": "INR 40,000 - 1,00,000 (over 3 years)",
+              "riskLevel": "High",
+              "timeToFirstJob": "3 - 4 years (paid articleship during prep)",
+              "timeline": [
+                {
+                  "stage": "CA Inter Direct Entry",
+                  "duration": "Months 1-9",
+                  "focus": "Register via B.Com route (55%+), clear both Inter groups"
+                },
+                {
+                  "stage": "2-Year Articleship",
+                  "duration": "Months 10-33",
+                  "focus": "Hands-on audit, tax & compliance at CA firm / Big 4"
+                },
+                {
+                  "stage": "CA Final",
+                  "duration": "Months 34-36",
+                  "focus": "Clear Final exams & ICAI campus placement"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "ICAI BOS Live & Free Portal",
+                  "searchKeywords": "ICAI BOS knowledge portal CA Inter free lectures"
+                },
+                {
+                  "name": "Neeraj Arora / CA Shubham Singhal Free Revision",
+                  "searchKeywords": "ICAI CA Inter audit tax free marathon YouTube"
+                }
+              ]
+            },
+            {
+              "id": "com-cma-cs-acca",
+              "title": "CMA / Company Secretary (CS) / ACCA",
+              "type": "Professional certification",
+              "requiredSkills": [
+                "Cost & Management Accounting / Corporate Law",
+                "IFRS & Governance",
+                "Excel modeling",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "ICMAI CMA Inter & Final",
+                "ICSI CS Executive & Professional",
+                "ACCA Papers"
+              ],
+              "typicalLpaRange": "6 - 14 LPA",
+              "preparationTimeMonths": 24,
+              "prepEffort": "High",
+              "prepCost": "INR 30,000 - 1,20,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "18 - 30 months",
+              "timeline": [
+                {
+                  "stage": "Choose Primary Body (CMA/CS/ACCA)",
+                  "duration": "Month 1",
+                  "focus": "Claim B.Com exemptions (especially in ACCA)"
+                },
+                {
+                  "stage": "Executive / Skill Level",
+                  "duration": "Months 2-12",
+                  "focus": "Clear core corporate law, cost, and reporting exams"
+                },
+                {
+                  "stage": "Practical Training & Final",
+                  "duration": "Months 13-24",
+                  "focus": "Join listed company CS dept or MNC finance"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "ICSI & ICMAI Official Student Portals",
+                  "searchKeywords": "ICSI CS Executive study material free PDF ICMAI"
+                },
+                {
+                  "name": "OpenTuition Free ACCA Lectures",
+                  "searchKeywords": "OpenTuition free ACCA lectures notes"
+                }
+              ]
+            },
+            {
+              "id": "com-banking-insurance",
+              "title": "Banking, SSC & Insurance Exams (IBPS / SBI / LIC)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Fast arithmetic & DI",
+                "Reasoning puzzles",
+                "Financial & economic awareness",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "IBPS PO / Clerk",
+                "SBI PO",
+                "RBI Assistant / Grade B",
+                "SSC CGL (AAO)"
+              ],
+              "typicalLpaRange": "6 - 13 LPA (up to 24 LPA for RBI Grade B)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "8 - 12 months",
+              "timeline": [
+                {
+                  "stage": "Prelims Speed Mastery",
+                  "duration": "Months 1-3",
+                  "focus": "100-question 60-minute accuracy drills"
+                },
+                {
+                  "stage": "Mains + Economic Awareness",
+                  "duration": "Months 4-6",
+                  "focus": "RBI circulars, Union Budget, and complex DI"
+                },
+                {
+                  "stage": "Interview",
+                  "duration": "Months 7-8",
+                  "focus": "Commerce/accounting basics + banking current affairs"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "RBI Official Website & Budget Highlights",
+                  "searchKeywords": "RBI official monetary policy financial awareness India"
+                },
+                {
+                  "name": "Anuj Jindal / AffairsCloud Free Summaries",
+                  "searchKeywords": "RBI Grade B IBPS PO free preparation YouTube"
+                }
+              ]
+            },
+            {
+              "id": "com-financial-analyst",
+              "title": "Financial Analyst & Equity Research (CFA / NISM)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Financial Statement Analysis",
+                "DCF & Valuation Modeling in Excel",
+                "Corporate Finance",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "NISM Research Analyst / Mutual Fund Certs",
+                "CFA Level 1",
+                "FMVA"
+              ],
+              "typicalLpaRange": "5 - 12 LPA (up to 18+ LPA post-CFA/MBA)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 3,000 - 15,000 (NISM); CFA higher",
+              "riskLevel": "Low",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Excel & 3-Statement Modeling",
+                  "duration": "Months 1-2",
+                  "focus": "Build DCF models for 3 NSE-listed Indian companies"
+                },
+                {
+                  "stage": "NISM Certifications",
+                  "duration": "Months 3-4",
+                  "focus": "Clear NISM Series XV (Research Analyst)"
+                },
+                {
+                  "stage": "Boutique IB / KPO / Big 4 Drives",
+                  "duration": "Months 5-6",
+                  "focus": "Apply to Crisil, TresVista, Evalueserve, Deloitte, EY"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NISM Official Study Workbooks",
+                  "searchKeywords": "NISM Series XV Research Analyst workbook"
+                },
+                {
+                  "name": "Aswath Damodaran Valuation Lectures",
+                  "searchKeywords": "Aswath Damodaran valuation corporate finance YouTube"
+                }
+              ]
+            },
+            {
+              "id": "com-mba-finance",
+              "title": "MBA Finance (CAT / XAT / SNAP)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Quant & DILR",
+                "Verbal critical reading",
+                "Macroeconomic awareness",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "CAT",
+                "XAT",
+                "IIFT / SNAP / NMAT"
+              ],
+              "typicalLpaRange": "14 - 28 LPA (Top 25 B-schools)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 8,000 - 25,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2.5 years (incl. MBA)",
+              "timeline": [
+                {
+                  "stage": "CAT Concept Building",
+                  "duration": "Months 1-4",
+                  "focus": "Cover Arithmetic, Algebra, DILR sets, and reading"
+                },
+                {
+                  "stage": "Mock Test Optimization",
+                  "duration": "Months 5-8",
+                  "focus": "20+ full mocks + sectional percentile boosting"
+                },
+                {
+                  "stage": "GD-PI & Finance Story",
+                  "duration": "Month 9+",
+                  "focus": "Connect B.Com concepts to recent Indian market news"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Rodha / 2IIM Free CAT Resources",
+                  "searchKeywords": "2IIM CAT free questions Rodha Quant playlist"
+                }
+              ]
+            },
+            {
+              "id": "com-big4-tax",
+              "title": "Big 4 Audit, Tax & GST Advisory Analyst",
+              "type": "Private job",
+              "requiredSkills": [
+                "Tally Prime / Zoho Books",
+                "GST & TDS compliance",
+                "Excel & Audit sampling",
+                "MS Excel & financial spreadsheets",
+                "Indian tax/compliance awareness"
+              ],
+              "keyExams": [
+                "Big 4 Campus / Off-Campus Aptitude & Accounting Test"
+              ],
+              "typicalLpaRange": "4 - 7.5 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Practical GST & Tally Skills",
+                  "duration": "Months 1-2",
+                  "focus": "Practice GSTR-1/3B filing workflows & Excel Pivot/XLOOKUP"
+                },
+                {
+                  "stage": "Campus & Off-Campus Drives",
+                  "duration": "Month 3",
+                  "focus": "Apply to Deloitte USI, EY GDS, KPMG, PwC, Grant Thornton"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "CBIC Official GST Portal Tutorials",
+                  "searchKeywords": "GST portal official tutorials CBIC India"
+                },
+                {
+                  "name": "SWAYAM Financial Accounting & Auditing",
+                  "searchKeywords": "SWAYAM B.Com auditing corporate accounting"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "management",
+      "name": "Management & Business",
+      "shortName": "Management",
+      "courses": [
+        {
+          "id": "bba-mba",
+          "name": "BBA / BMS / MBA",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)",
+            "MBA Student"
+          ],
+          "careerPaths": [
+            {
+              "id": "mgt-marketing",
+              "title": "Marketing, Brand & Growth Management",
+              "type": "Private job",
+              "requiredSkills": [
+                "Consumer insight & positioning",
+                "Performance marketing & analytics",
+                "Case storytelling",
+                "Structured presentation & decks",
+                "Data-backed decision making"
+              ],
+              "keyExams": [
+                "Company Case Competitions (HUL LIME, Tata Crucible)",
+                "Google/Meta Certs"
+              ],
+              "typicalLpaRange": "5 - 18 LPA (UG to MBA tier)",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Digital & Brand Foundations",
+                  "duration": "Months 1-2",
+                  "focus": "Learn Google Ads, GA4, Meta Ads, and FMCG GTM teardowns"
+                },
+                {
+                  "stage": "Live Campaign / Case Deck",
+                  "duration": "Months 3-4",
+                  "focus": "Run a micro-campaign or enter 2 national B-school case comps"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Google Skillshop (Free Certifications)",
+                  "searchKeywords": "Google Skillshop Google Analytics 4 free certification"
+                },
+                {
+                  "name": "SWAYAM Marketing Management",
+                  "searchKeywords": "NPTEL SWAYAM marketing management IIM"
+                }
+              ]
+            },
+            {
+              "id": "mgt-hr",
+              "title": "Human Resources (HRBP / Talent Acquisition)",
+              "type": "Private job",
+              "requiredSkills": [
+                "People communication",
+                "Indian labour laws & payroll basics",
+                "HR analytics in Excel",
+                "Structured presentation & decks",
+                "Data-backed decision making"
+              ],
+              "keyExams": [
+                "XLRI XAT (for MBA HR)",
+                "TISSNET / CUET PG"
+              ],
+              "typicalLpaRange": "4.5 - 16 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 8,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Recruitment & HR Ops Basics",
+                  "duration": "Months 1-2",
+                  "focus": "Understand sourcing, ATS workflows, and engagement metrics"
+                },
+                {
+                  "stage": "HR Internship",
+                  "duration": "Months 3-4",
+                  "focus": "Complete a 2-month talent or people-ops internship"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Human Resource Management",
+                  "searchKeywords": "NPTEL Human Resource Management IIT"
+                }
+              ]
+            },
+            {
+              "id": "mgt-consulting",
+              "title": "Management & Strategy Consulting",
+              "type": "Private job",
+              "requiredSkills": [
+                "MECE structured problem solving",
+                "Guesstimates & P&L cases",
+                "Executive slide decks",
+                "Structured presentation & decks",
+                "Data-backed decision making"
+              ],
+              "keyExams": [
+                "CAT / GMAT (for MBB/Big 4)",
+                "Case Interview Rounds"
+              ],
+              "typicalLpaRange": "8 - 28 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 0 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Case Frameworks & Guesstimates",
+                  "duration": "Months 1-3",
+                  "focus": "Practice profitability, market entry & Indian market sizing"
+                },
+                {
+                  "stage": "Peer Case Drills & Boutiques",
+                  "duration": "Months 4-6",
+                  "focus": "Apply to Dalberg, Samagra, ZS, Redseer, Big 4 Advisory"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "IIM Casebooks (Free PDFs)",
+                  "searchKeywords": "IIM Ahmedabad Bangalore Consulting Club Casebook PDF"
+                },
+                {
+                  "name": "Victor Cheng Case Interview Basics",
+                  "searchKeywords": "Victor Cheng LOMS case interview framework"
+                }
+              ]
+            },
+            {
+              "id": "mgt-product",
+              "title": "Associate Product Manager (APM)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Product sense & user research",
+                "SQL & funnel metrics",
+                "Wireframing (Figma)",
+                "Structured presentation & decks",
+                "Data-backed decision making"
+              ],
+              "keyExams": [
+                "PM Case Decks & Teardowns",
+                "NextLeap / Product Folks Challenges"
+              ],
+              "typicalLpaRange": "7 - 20 LPA",
+              "preparationTimeMonths": 5,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 7 months",
+              "timeline": [
+                {
+                  "stage": "Product Teardowns & SQL",
+                  "duration": "Months 1-2",
+                  "focus": "Publish 3 teardowns of Indian apps (Swiggy, Zerodha, CRED)"
+                },
+                {
+                  "stage": "APM Fellowships & Applications",
+                  "duration": "Months 3-5",
+                  "focus": "Apply to Flipkart, Razorpay, Meesho, Zomato APM roles"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "The Product Folks / NextLeap Free Teardowns",
+                  "searchKeywords": "The Product Folks APM case study India"
+                },
+                {
+                  "name": "freeCodeCamp SQL & Figma Basics",
+                  "searchKeywords": "freeCodeCamp Figma UI UX SQL basics"
+                }
+              ]
+            },
+            {
+              "id": "mgt-entrepreneurship",
+              "title": "Entrepreneurship & Family Business Modernization",
+              "type": "Entrepreneurship",
+              "requiredSkills": [
+                "Unit economics & cashflow",
+                "Sales & B2B distribution",
+                "Digitalizing operations",
+                "Structured presentation & decks",
+                "Data-backed decision making"
+              ],
+              "keyExams": [
+                "No exam — Market validation & MSME/Startup India schemes"
+              ],
+              "typicalLpaRange": "Profit & equity driven (variable)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 10,000 - 1,00,000 (pilot working capital)",
+              "riskLevel": "High",
+              "timeToFirstJob": "Immediate / 3-6 months pilot",
+              "timeline": [
+                {
+                  "stage": "Customer & Unit Economics Audit",
+                  "duration": "Months 1-2",
+                  "focus": "Shadow operations or interview 30 target buyers"
+                },
+                {
+                  "stage": "Digital/GTM Pilot",
+                  "duration": "Months 3-6",
+                  "focus": "Launch WhatsApp/ONDC/D2C channel or CRM workflow"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Startup India & MSME Schemes",
+                  "searchKeywords": "Startup India Udyam MSME registration schemes"
+                },
+                {
+                  "name": "NPTEL Entrepreneurship (IIT Madras)",
+                  "searchKeywords": "NPTEL Entrepreneurship IIT Madras"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts-humanities",
+      "name": "Arts, Humanities & Social Sciences",
+      "shortName": "Arts & Humanities",
+      "courses": [
+        {
+          "id": "ba-general",
+          "name": "BA (History / Pol Sci / Sociology / Economics)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "arts-upsc",
+              "title": "UPSC Civil Services (IAS/IPS/IFS) & State PSC",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Analytical answer writing",
+                "Current affairs synthesis",
+                "Polity, Economy & History depth",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "UPSC CSE (Prelims, Mains, Interview)",
+                "State PCS (UPPSC, BPSC, MPSC, RAS)"
+              ],
+              "typicalLpaRange": "10 - 15 LPA (Level 10 Pay + govt facilities)",
+              "preparationTimeMonths": 15,
+              "prepEffort": "Intense",
+              "prepCost": "INR 5,000 - 40,000 (NCERTs + Test Series)",
+              "riskLevel": "High",
+              "timeToFirstJob": "18 - 30 months",
+              "timeline": [
+                {
+                  "stage": "NCERT + Standard Books",
+                  "duration": "Months 1-6",
+                  "focus": "Finish Class 6-12 NCERTs, Laxmikanth, Spectrum, Economy"
+                },
+                {
+                  "stage": "Optional + Answer Writing",
+                  "duration": "Months 7-11",
+                  "focus": "Daily 2 Mains answers + Optional subject completion"
+                },
+                {
+                  "stage": "Prelims Test Marathon",
+                  "duration": "Months 12-15",
+                  "focus": "CSAT + GS Prelims mocks; always keep State PCS / Plan B active"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NCERT Official + PIB + Sansad TV",
+                  "searchKeywords": "NCERT textbooks free PDF PIB India Sansad TV"
+                },
+                {
+                  "name": "PRS India & Mrunal Economy",
+                  "searchKeywords": "Mrunal Economy UPSC free lectures PRS India"
+                }
+              ]
+            },
+            {
+              "id": "arts-policy",
+              "title": "Public Policy Research & Think Tanks",
+              "type": "Private job",
+              "requiredSkills": [
+                "Policy memo writing",
+                "Qualitative & quantitative research",
+                "Data visualization (Excel/R/Stata)",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "CUET PG (MPP / Development Studies)",
+                "LAMP Fellowship",
+                "Gandhi Fellowship"
+              ],
+              "typicalLpaRange": "5 - 12 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Policy Brief Portfolio",
+                  "duration": "Months 1-3",
+                  "focus": "Write 3 evidence-backed briefs on Indian education/urban/climate policy"
+                },
+                {
+                  "stage": "Fellowships & Think Tanks",
+                  "duration": "Months 4-6",
+                  "focus": "Apply to LAMP, PRS, NITI Aayog internships, CPR, CEEW"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NITI Aayog & PRS Legislative Briefs",
+                  "searchKeywords": "NITI Aayog reports PRS Legislative Research India"
+                },
+                {
+                  "name": "SWAYAM Public Policy Courses",
+                  "searchKeywords": "SWAYAM Public Policy Governance India"
+                }
+              ]
+            },
+            {
+              "id": "arts-net-phd",
+              "title": "Academia & Research (MA + UGC NET + PhD)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Academic writing & citations",
+                "Subject theory depth",
+                "Research methodology",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "CUET PG (MA)",
+                "UGC NET / JRF"
+              ],
+              "typicalLpaRange": "4.5 - 11 LPA (JRF INR 37k/mo -> Assistant Prof)",
+              "preparationTimeMonths": 12,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 12,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2 - 5 years",
+              "timeline": [
+                {
+                  "stage": "MA via CUET PG",
+                  "duration": "Months 1-4",
+                  "focus": "Target JNU, DU, TISS, Hyderabad Univ, BHU"
+                },
+                {
+                  "stage": "UGC NET Paper 1 & 2",
+                  "duration": "During MA",
+                  "focus": "Clear NET JRF for PhD funding & college lectureship"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "e-PG Pathshala (UGC Free)",
+                  "searchKeywords": "e-PG Pathshala INFLIBNET humanities social sciences"
+                },
+                {
+                  "name": "SWAYAM UGC NET Prep",
+                  "searchKeywords": "SWAYAM UGC NET Paper 1 research aptitude"
+                }
+              ]
+            },
+            {
+              "id": "arts-ngo-csr",
+              "title": "NGO, Development Sector & Corporate CSR",
+              "type": "Private job",
+              "requiredSkills": [
+                "Impact evaluation",
+                "Grant & report writing",
+                "Field stakeholder coordination",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "TISS CUET PG",
+                "SBI Youth for India",
+                "Teach For India Fellowship"
+              ],
+              "typicalLpaRange": "4 - 10 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Field Volunteering & Reporting",
+                  "duration": "Months 1-2",
+                  "focus": "Volunteer with a local NGO and document impact metrics"
+                },
+                {
+                  "stage": "Fellowships & CSR Teams",
+                  "duration": "Months 3-4",
+                  "focus": "Apply to Teach For India, Piramal, Azim Premji Foundation"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SWAYAM Rural Development & CSR",
+                  "searchKeywords": "SWAYAM corporate social responsibility rural development"
+                }
+              ]
+            },
+            {
+              "id": "arts-3yr-llb",
+              "title": "3-Year LLB (DU / GLC / NLSAT) -> Legal Career",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Legal aptitude",
+                "Reading comprehension",
+                "Constitutional & current affairs",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "CUET PG Law (COQP11)",
+                "MH CET Law (3-Year)",
+                "NLSAT"
+              ],
+              "typicalLpaRange": "6 - 16 LPA (post-LLB)",
+              "preparationTimeMonths": 5,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 years (LLB)",
+              "timeline": [
+                {
+                  "stage": "Constitutional Law & Logic",
+                  "duration": "Months 1-3",
+                  "focus": "Prepare English, GK, Legal Reasoning for DU/MHCET"
+                },
+                {
+                  "stage": "Admissions & Moot Courts",
+                  "duration": "Months 4-5",
+                  "focus": "Join Faculty of Law DU, GLC Mumbai, or NLSIU 3-yr LLB"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "LiveLaw / Bar & Bench Legal Summaries",
+                  "searchKeywords": "LiveLaw Supreme Court landmark judgments India"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ba-english",
+          "name": "BA English / Languages",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "eng-content-ux",
+              "title": "Content Writing, UX Writing & Editorial Strategy",
+              "type": "Private job",
+              "requiredSkills": [
+                "Crisp audience-first writing",
+                "SEO & product microcopy",
+                "Research & editing",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "No exam — Writing Portfolio & Editorial Tests"
+              ],
+              "typicalLpaRange": "4 - 11 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 3,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Build 5-Piece Portfolio",
+                  "duration": "Month 1",
+                  "focus": "Write long-form guides, SaaS explainers, and UX copy samples"
+                },
+                {
+                  "stage": "SEO & Agency/SaaS Applications",
+                  "duration": "Months 2-3",
+                  "focus": "Target Zoho, Freshworks, agencies, and B2B SaaS firms"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "HubSpot Content Marketing (Free)",
+                  "searchKeywords": "HubSpot Academy free content marketing certification"
+                },
+                {
+                  "name": "Google Technical Writing Course",
+                  "searchKeywords": "Google Developers technical writing course free"
+                }
+              ]
+            },
+            {
+              "id": "eng-translation",
+              "title": "Translation, Localization & Subtitling (Indian/Foreign Lang)",
+              "type": "Creative or freelance",
+              "requiredSkills": [
+                "Bilingual fluency",
+                "Cultural nuance",
+                "CAT tools & subtitling",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "SSC JHT (Junior Hindi Translator)",
+                "Language Proficiency Exams (JLPT/DELF/Goethe)"
+              ],
+              "typicalLpaRange": "4 - 10 LPA",
+              "preparationTimeMonths": 5,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 2,000 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Build Bilingual Samples",
+                  "duration": "Months 1-2",
+                  "focus": "Translate articles/scripts between English and Hindi/Regional/Foreign language"
+                },
+                {
+                  "stage": "SSC JHT / OTT & EdTech Agencies",
+                  "duration": "Months 3-5",
+                  "focus": "Apply to localization vendors, OTT platforms, or SSC JHT"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "National Translation Mission (NTM India)",
+                  "searchKeywords": "National Translation Mission India resources"
+                },
+                {
+                  "name": "SWAYAM Translation Studies",
+                  "searchKeywords": "SWAYAM translation studies English Hindi"
+                }
+              ]
+            },
+            {
+              "id": "eng-publishing",
+              "title": "Publishing, Editing & Book/Academic Editorial",
+              "type": "Private job",
+              "requiredSkills": [
+                "Copyediting & proofreading",
+                "Chicago/APA style guides",
+                "Manuscript assessment",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "Publisher Editing Tests (Penguin, HarperCollins, Oxford UP, Sage)"
+              ],
+              "typicalLpaRange": "3.8 - 8 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Copyediting Mastery",
+                  "duration": "Months 1-2",
+                  "focus": "Practice structural and line editing on academic/fiction drafts"
+                },
+                {
+                  "stage": "Publishing Internships",
+                  "duration": "Months 3-4",
+                  "focus": "Apply to NBT, HarperCollins India, OUP, and EdTech editorial"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "IGNOU / SWAYAM Publishing & Editing",
+                  "searchKeywords": "SWAYAM IGNOU book publishing editing course"
+                }
+              ]
+            },
+            {
+              "id": "eng-teaching-upsc",
+              "title": "Teaching (B.Ed + CTET) / Corporate Comms / UPSC",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Pedagogy & grammar mastery",
+                "Persuasive speaking",
+                "Essay & GS synthesis",
+                "Structured essay & note synthesis",
+                "Current affairs & critical reading"
+              ],
+              "keyExams": [
+                "CTET / State TET",
+                "KVS TGT English",
+                "UPSC CSE"
+              ],
+              "typicalLpaRange": "5 - 12 LPA",
+              "preparationTimeMonths": 10,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 3,000 - 25,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "6 - 24 months",
+              "timeline": [
+                {
+                  "stage": "Pick Track (Teaching vs UPSC vs PR)",
+                  "duration": "Month 1",
+                  "focus": "Decide between B.Ed+CTET, PR agencies, or Civil Services"
+                },
+                {
+                  "stage": "Structured Prep & Applications",
+                  "duration": "Months 2-10",
+                  "focus": "Execute exam or PR agency portfolio plan"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SWAYAM English & Communication",
+                  "searchKeywords": "SWAYAM English literature communication pedagogy"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "name": "Law & Legal Studies",
+      "shortName": "Law",
+      "courses": [
+        {
+          "id": "ba-llb",
+          "name": "Law (BA LLB / BBA LLB / LLB)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1-2",
+            "Year 3-4",
+            "Final Year",
+            "LLB Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "law-judiciary",
+              "title": "Judicial Services Exams (PCS-J / Civil Judge)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Bare Acts mastery (BNS, BNSS, BSA, CPC, Constitution)",
+                "Judgment writing",
+                "Local language proficiency",
+                "Legal research & case citation",
+                "Statutory interpretation"
+              ],
+              "keyExams": [
+                "State Judicial Services (UP, Delhi, Rajasthan, MP, Bihar PCS-J)"
+              ],
+              "typicalLpaRange": "11 - 16 LPA (Judicial Pay + allowances)",
+              "preparationTimeMonths": 14,
+              "prepEffort": "Intense",
+              "prepCost": "INR 5,000 - 35,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "15 - 24 months",
+              "timeline": [
+                {
+                  "stage": "Major Bare Acts & BNS/BNSS/BSA",
+                  "duration": "Months 1-6",
+                  "focus": "Master new criminal laws, CPC, Contract, Constitution"
+                },
+                {
+                  "stage": "Mains Judgment Writing",
+                  "duration": "Months 7-11",
+                  "focus": "Practice framing issues, charges, and reasoned orders"
+                },
+                {
+                  "stage": "Prelims + Viva",
+                  "duration": "Months 12-14",
+                  "focus": "State-specific local acts + GK + mock interview"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "IndiaCode Official Bare Acts",
+                  "searchKeywords": "IndiaCode Ministry of Law bare acts official"
+                },
+                {
+                  "name": "LiveLaw & SCC Online Student Digest",
+                  "searchKeywords": "LiveLaw judiciary preparation important judgments"
+                }
+              ]
+            },
+            {
+              "id": "law-corporate",
+              "title": "Corporate Law Firms & In-House Counsel",
+              "type": "Private job",
+              "requiredSkills": [
+                "Contract drafting & redlining",
+                "M&A / SEBI / Company Law",
+                "Commercial awareness",
+                "Legal research & case citation",
+                "Statutory interpretation"
+              ],
+              "keyExams": [
+                "AIBE (All India Bar Exam)",
+                "Assessment Internships"
+              ],
+              "typicalLpaRange": "6 - 18 LPA (Tier 1 firms 15-18 LPA; in-house 6-12 LPA)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 3,500 (AIBE) + internships",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "3 - 8 months",
+              "timeline": [
+                {
+                  "stage": "Drafting & Corporate Internships",
+                  "duration": "Months 1-4",
+                  "focus": "Complete 2-3 internships in corporate firms/startup legal teams"
+                },
+                {
+                  "stage": "AIBE & Assessment Interviews",
+                  "duration": "Months 5-6",
+                  "focus": "Clear AIBE and apply for Legal Associate roles"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "MCA & SEBI Official Regulations",
+                  "searchKeywords": "Ministry of Corporate Affairs Companies Act 2013 SEBI LODR"
+                },
+                {
+                  "name": "Bar Council of India AIBE Syllabus",
+                  "searchKeywords": "AIBE Bar Council of India official syllabus"
+                }
+              ]
+            },
+            {
+              "id": "law-litigation",
+              "title": "Litigation (High Court / Trial & Supreme Court Chambers)",
+              "type": "Creative or freelance",
+              "requiredSkills": [
+                "Courtroom advocacy & drafting",
+                "Case research",
+                "Resilience during early years",
+                "Legal research & case citation",
+                "Statutory interpretation"
+              ],
+              "keyExams": [
+                "State Bar Enrollment + AIBE"
+              ],
+              "typicalLpaRange": "3 - 8 LPA initially (scales sharply after 3-5 yrs)",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 15,000 (Bar enrollment)",
+              "riskLevel": "High",
+              "timeToFirstJob": "1 - 3 months (Chamber joining)",
+              "timeline": [
+                {
+                  "stage": "Drafting & Court Observation",
+                  "duration": "Months 1-2",
+                  "focus": "Draft plaints, writs, bail applications under senior counsel"
+                },
+                {
+                  "stage": "Bar Enrollment & AIBE",
+                  "duration": "Month 3+",
+                  "focus": "Obtain Certificate of Practice and appear in hearings"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "eCourts Services & Indian Kanoon",
+                  "searchKeywords": "Indian Kanoon Supreme Court case law research"
+                }
+              ]
+            },
+            {
+              "id": "law-clat-pg-legaltech",
+              "title": "CLAT PG (LL.M / PSU Legal) & Legal Tech / Compliance",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Jurisprudence & Constitutional law",
+                "Privacy/DPDP Act & AI compliance",
+                "CLM tools",
+                "Legal research & case citation",
+                "Statutory interpretation"
+              ],
+              "keyExams": [
+                "CLAT PG",
+                "RBI Grade B Legal",
+                "SEBI Grade A Legal"
+              ],
+              "typicalLpaRange": "8 - 18 LPA (PSUs / RBI / Legal Tech)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 4,000 - 15,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "6 - 12 months",
+              "timeline": [
+                {
+                  "stage": "CLAT PG + Landmark Cases",
+                  "duration": "Months 1-4",
+                  "focus": "Master recent Supreme Court Constitution Bench rulings"
+                },
+                {
+                  "stage": "PSU / Regulatory / LegalOps",
+                  "duration": "Months 5-6",
+                  "focus": "Target ONGC/IOCL Legal, SEBI Legal, or CLM startups"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "MeitY DPDP Act & SEBI Official",
+                  "searchKeywords": "India DPDP Act 2023 MeitY official text"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-arch",
+      "name": "Design, Fine Arts & Architecture",
+      "shortName": "Design & Arch",
+      "courses": [
+        {
+          "id": "design-arch-ug",
+          "name": "Design (B.Des) / Fine Arts (BFA) / Architecture (B.Arch)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1-2",
+            "Year 3",
+            "Final Year",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "des-uiux",
+              "title": "UI/UX & Product Designer",
+              "type": "Private job",
+              "requiredSkills": [
+                "Figma & Design Systems",
+                "User research & usability testing",
+                "Case-study storytelling",
+                "Design critique & iteration",
+                "User empathy & observation"
+              ],
+              "keyExams": [
+                "Portfolio & Design Whiteboard Challenges (CEED for M.Des optional)"
+              ],
+              "typicalLpaRange": "6 - 16 LPA",
+              "preparationTimeMonths": 5,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Figma + 2 End-to-End Case Studies",
+                  "duration": "Months 1-3",
+                  "focus": "Solve real Indian UX problems (fintech, transit, edtech)"
+                },
+                {
+                  "stage": "Design Reviews & Applications",
+                  "duration": "Months 4-5",
+                  "focus": "Publish on Behance/Portfolio and apply to SaaS & startups"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Interaction Design & Figma Official",
+                  "searchKeywords": "NPTEL Interaction Design Figma official learn"
+                },
+                {
+                  "name": "Ansh Mehra / Saptarshi Prakash UX",
+                  "searchKeywords": "Saptarshi Prakash Ansh Mehra UI UX YouTube India"
+                }
+              ]
+            },
+            {
+              "id": "des-graphic-anim",
+              "title": "Graphic, Brand & Motion / 3D Animation Designer",
+              "type": "Creative or freelance",
+              "requiredSkills": [
+                "Typography & visual hierarchy",
+                "Illustrator / Photoshop / Blender / After Effects",
+                "Brand systems",
+                "Design critique & iteration",
+                "User empathy & observation"
+              ],
+              "keyExams": [
+                "No exam — Behance/Showreel Portfolio"
+              ],
+              "typicalLpaRange": "4 - 11 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2 - 5 months",
+              "timeline": [
+                {
+                  "stage": "60-Second Showreel / Brand Book",
+                  "duration": "Months 1-2",
+                  "focus": "Create 3 cohesive brand identities or Blender/AE reels"
+                },
+                {
+                  "stage": "Studios & Retainer Clients",
+                  "duration": "Months 3-4",
+                  "focus": "Apply to D2C brands, gaming studios, and agencies"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Blender Guru / GFXMentor Free",
+                  "searchKeywords": "GFXMentor Photoshop Illustrator Blender Guru free"
+                }
+              ]
+            },
+            {
+              "id": "des-architecture",
+              "title": "Registered Architect & Sustainable Urban Design (NATA / COA)",
+              "type": "Professional certification",
+              "requiredSkills": [
+                "AutoCAD, Revit, Rhino/SketchUp",
+                "Building bye-laws & sustainability",
+                "Site execution",
+                "Design critique & iteration",
+                "User empathy & observation"
+              ],
+              "keyExams": [
+                "NATA / JEE Paper 2 (entry)",
+                "COA Registration",
+                "GATE Architecture (M.Arch)"
+              ],
+              "typicalLpaRange": "4 - 10 LPA (scales with independent practice)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 15,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "BIM (Revit) & Portfolio Polish",
+                  "duration": "Months 1-3",
+                  "focus": "Upgrade CAD drawings to BIM + climate-responsive sheets"
+                },
+                {
+                  "stage": "COA Reg & Practice / GATE AR",
+                  "duration": "Months 4-6",
+                  "focus": "Register with Council of Architecture or prepare GATE AR"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NPTEL Sustainable Architecture (IIT Roorkee)",
+                  "searchKeywords": "NPTEL Sustainable Architecture IIT Roorkee"
+                }
+              ]
+            },
+            {
+              "id": "des-freelance",
+              "title": "Independent Creative Studio & Global Freelancing",
+              "type": "Entrepreneurship",
+              "requiredSkills": [
+                "Client discovery & pricing",
+                "Design delivery speed",
+                "Invoice & IP contracts",
+                "Design critique & iteration",
+                "User empathy & observation"
+              ],
+              "keyExams": [
+                "No exam — Case Studies & Social Proof"
+              ],
+              "typicalLpaRange": "5 - 18 LPA (client volume dependent)",
+              "preparationTimeMonths": 4,
+              "prepEffort": "High",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Pick a Niche (SaaS Decks / D2C)",
+                  "duration": "Month 1",
+                  "focus": "Package fixed-scope offers instead of hourly pricing"
+                },
+                {
+                  "stage": "Outreach & Referrals",
+                  "duration": "Months 2-4",
+                  "focus": "Cold outreach on LinkedIn, Contra, and Indian startup founders"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "The Futur Freelance Pricing Guides",
+                  "searchKeywords": "The Futur freelance design pricing proposal YouTube"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mass-comm",
+      "name": "Mass Communication & Journalism",
+      "shortName": "Mass Comm",
+      "courses": [
+        {
+          "id": "bjmc",
+          "name": "Mass Comm / Journalism (BJMC / BAJMC / MJMC)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Final)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "mc-reporting",
+              "title": "News Reporting, Investigative & Digital Journalism",
+              "type": "Private job",
+              "requiredSkills": [
+                "Fact-checking & beat reporting",
+                "Newsroom speed",
+                "Multimedia storytelling",
+                "Audience-first storytelling",
+                "Fact verification & media ethics"
+              ],
+              "keyExams": [
+                "IIMC Entrance (CUET PG)",
+                "ACJ / XIC Entrance",
+                "Newsroom Writing Tests"
+              ],
+              "typicalLpaRange": "3.6 - 9 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2 - 5 months",
+              "timeline": [
+                {
+                  "stage": "Publish 8-10 Byline Stories",
+                  "duration": "Months 1-2",
+                  "focus": "Cover civic, business, or campus beats on Substack/college press"
+                },
+                {
+                  "stage": "Newsroom Internships / IIMC",
+                  "duration": "Months 3-4",
+                  "focus": "Apply to Indian Express, Mint, Scroll, PTI, or IIMC"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Reuters / Poynter Free Journalism Training",
+                  "searchKeywords": "Reuters digital journalism free training course"
+                },
+                {
+                  "name": "SWAYAM Journalism & Mass Comm",
+                  "searchKeywords": "SWAYAM journalism mass communication courses"
+                }
+              ]
+            },
+            {
+              "id": "mc-video",
+              "title": "Video Production, Documentary & OTT Editing",
+              "type": "Creative or freelance",
+              "requiredSkills": [
+                "Premiere Pro / DaVinci Resolve",
+                "Scriptwriting & pacing",
+                "Camera & audio basics",
+                "Audience-first storytelling",
+                "Fact verification & media ethics"
+              ],
+              "keyExams": [
+                "FTII / SRFTI JET (optional PG)",
+                "Production Showreel"
+              ],
+              "typicalLpaRange": "4 - 12 LPA",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 8,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "2 Short Films / Docu-Explainers",
+                  "duration": "Months 1-2",
+                  "focus": "Shoot & edit crisp 3-5 min visual stories"
+                },
+                {
+                  "stage": "Production Houses & Creators",
+                  "duration": "Months 3-4",
+                  "focus": "Pitch showreel to OTT agencies and YouTube networks"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "DaVinci Resolve Official Free Training",
+                  "searchKeywords": "Blackmagic Design DaVinci Resolve free training videos"
+                }
+              ]
+            },
+            {
+              "id": "mc-pr-digital",
+              "title": "Public Relations (PR) & Digital Marketing",
+              "type": "Private job",
+              "requiredSkills": [
+                "Press releases & media relations",
+                "SEO, social analytics & brand crises",
+                "Client pitching",
+                "Audience-first storytelling",
+                "Fact verification & media ethics"
+              ],
+              "keyExams": [
+                "PR Agency Writing & Pitch Assessments"
+              ],
+              "typicalLpaRange": "4.2 - 10 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 3,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "PR Kit & Campaign Audit",
+                  "duration": "Months 1-2",
+                  "focus": "Draft mock press releases & audit 2 Indian D2C social brands"
+                },
+                {
+                  "stage": "Agency Drives",
+                  "duration": "Month 3",
+                  "focus": "Apply to Edelman, Adfactors PR, Weber Shandwick, Schbang"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Google Digital Garage & HubSpot PR/Social",
+                  "searchKeywords": "Google Digital Garage fundamentals of digital marketing"
+                }
+              ]
+            },
+            {
+              "id": "mc-creator",
+              "title": "Independent Content Creator & Niche Media Brand",
+              "type": "Entrepreneurship",
+              "requiredSkills": [
+                "Hook & retention scripting",
+                "Audience community building",
+                "Brand sponsorship negotiation",
+                "Audience-first storytelling",
+                "Fact verification & media ethics"
+              ],
+              "keyExams": [
+                "No exam — Consistent Publishing & Distribution"
+              ],
+              "typicalLpaRange": "3 - 15+ LPA (audience & niche dependent)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "High",
+              "prepCost": "INR 0 - 15,000",
+              "riskLevel": "High",
+              "timeToFirstJob": "4 - 8 months to monetization",
+              "timeline": [
+                {
+                  "stage": "Pick High-Value Niche",
+                  "duration": "Month 1",
+                  "focus": "Choose finance, tech, careers, or local culture explainers"
+                },
+                {
+                  "stage": "50-Piece Publishing Sprint",
+                  "duration": "Months 2-6",
+                  "focus": "Ship consistently, analyze retention, build newsletter"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "YouTube Creator Academy",
+                  "searchKeywords": "YouTube Creator Academy storytelling retention"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hospitality-agri-edu",
+      "name": "Hospitality, Agriculture & Education",
+      "shortName": "Hospitality / Agri / Ed",
+      "courses": [
+        {
+          "id": "hotel-management",
+          "name": "Hotel Management (BHM / B.Sc HHA)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2",
+            "Year 3 (Industrial Training)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "hm-luxury-ops",
+              "title": "Luxury Hotel Operations & Management Trainee (Taj / Oberoi / ITC)",
+              "type": "Private job",
+              "requiredSkills": [
+                "Guest service excellence",
+                "F&B / Front Office / Housekeeping ops",
+                "Grooming & poise",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "OCLD (Oberoi Centre)",
+                "IHCL Taj Management Trainee",
+                "ITC Welcomgroup"
+              ],
+              "typicalLpaRange": "4 - 9.5 LPA (MT programs)",
+              "preparationTimeMonths": 4,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 5 months",
+              "timeline": [
+                {
+                  "stage": "Industrial Training Excellence",
+                  "duration": "Months 1-2",
+                  "focus": "Collect strong supervisor recommendations in 5-star hotel"
+                },
+                {
+                  "stage": "OCLD / MT Selection Rounds",
+                  "duration": "Months 3-4",
+                  "focus": "Clear GD, role-play, and hospitality aptitude panels"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SWAYAM Tourism & Hospitality Management",
+                  "searchKeywords": "SWAYAM hospitality front office F&B management"
+                }
+              ]
+            },
+            {
+              "id": "hm-aviation-cruise",
+              "title": "Aviation, Cruise Lines & Corporate Event Management",
+              "type": "Private job",
+              "requiredSkills": [
+                "Crisis & safety handling",
+                "Multicultural hospitality",
+                "Vendor & event logistics",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "Airline / Cruise Line Assessment Days"
+              ],
+              "typicalLpaRange": "4.5 - 11 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0 - 5,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "CV & Grooming Prep",
+                  "duration": "Month 1",
+                  "focus": "Highlight customer-facing hours and languages known"
+                },
+                {
+                  "stage": "Walk-in & Campus Drives",
+                  "duration": "Months 2-3",
+                  "focus": "Apply to IndiGo, Air India, Royal Caribbean, Wizcraft"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "Skill India Hospitality & Tourism",
+                  "searchKeywords": "THSC Tourism Hospitality Skill Council India courses"
+                }
+              ]
+            },
+            {
+              "id": "hm-fb-entrepreneur",
+              "title": "Cloud Kitchen, Cafe & Hospitality Entrepreneurship",
+              "type": "Entrepreneurship",
+              "requiredSkills": [
+                "Food costing & menu engineering",
+                "FSSAI compliance",
+                "Zomato/Swiggy unit economics",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "No exam — FSSAI Licensing & Pilot Kitchen"
+              ],
+              "typicalLpaRange": "Variable (business profit driven)",
+              "preparationTimeMonths": 5,
+              "prepEffort": "High",
+              "prepCost": "INR 50,000 - 3,00,000 (micro pilot)",
+              "riskLevel": "High",
+              "timeToFirstJob": "3 - 6 months",
+              "timeline": [
+                {
+                  "stage": "Menu Costing & FSSAI",
+                  "duration": "Months 1-2",
+                  "focus": "Validate 5-item high-margin menu and food safety SOPs"
+                },
+                {
+                  "stage": "Launch & Delivery Optimization",
+                  "duration": "Months 3-5",
+                  "focus": "Track repeat orders and food cost under 32%"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "FSSAI FoSTaC Free Food Safety Info",
+                  "searchKeywords": "FSSAI FoSTaC food safety training India"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "agriculture",
+          "name": "Agriculture (B.Sc Agriculture / Agri-Tech)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1-2",
+            "Year 3",
+            "Year 4 (RAWE)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "agri-icar",
+              "title": "ICAR JRF / SRF / Agricultural Scientist (ARS)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Agronomy, Genetics & Soil Science depth",
+                "Experimental statistics",
+                "Research aptitude",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "ICAR AIEEA (PG)",
+                "ICAR NET / ARS"
+              ],
+              "typicalLpaRange": "8 - 14 LPA (ARS Scientist / Fellow)",
+              "preparationTimeMonths": 9,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 10,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "12 - 24 months",
+              "timeline": [
+                {
+                  "stage": "Standard Agri Textbooks",
+                  "duration": "Months 1-5",
+                  "focus": "Master Nem Raj Sunda, Arun Katyayan & subject specialization"
+                },
+                {
+                  "stage": "ICAR Mock Drills",
+                  "duration": "Months 6-9",
+                  "focus": "Solve past 10-year ICAR PG papers"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "e-Krishi Shiksha (ICAR Free Portal)",
+                  "searchKeywords": "ICAR e-Krishi Shiksha free courses notes"
+                }
+              ]
+            },
+            {
+              "id": "agri-nabard-afo",
+              "title": "Agri-Banking Officer (IBPS AFO / NABARD Grade A)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Rural banking & govt agri schemes",
+                "Quant & Reasoning speed",
+                "Crop & soil basics",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "IBPS SO (AFO)",
+                "NABARD Grade A",
+                "IFFCO / KRIBHCO AGT"
+              ],
+              "typicalLpaRange": "7 - 16 LPA (NABARD ~16 LPA; AFO ~8 LPA)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 2,000 - 12,000",
+              "riskLevel": "Moderate",
+              "timeToFirstJob": "8 - 12 months",
+              "timeline": [
+                {
+                  "stage": "Prelims (Quant/Reasoning/Eng)",
+                  "duration": "Months 1-3",
+                  "focus": "Clear sectional cutoffs cleanly"
+                },
+                {
+                  "stage": "Agriculture & Rural Dev (ARD)",
+                  "duration": "Months 4-8",
+                  "focus": "Study NABARD annual report, MSP, PM-KISAN, and agronomy"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NABARD Official Reports & Schemes",
+                  "searchKeywords": "NABARD annual report India agriculture rural schemes"
+                },
+                {
+                  "name": "Vikaspedia Agriculture Portal",
+                  "searchKeywords": "Vikaspedia agriculture schemes India"
+                }
+              ]
+            },
+            {
+              "id": "agri-abm",
+              "title": "Agri-Business Management (IIM-A FABM / MANAGE / Private)",
+              "type": "Higher studies",
+              "requiredSkills": [
+                "Agri supply chain & commodity pricing",
+                "Sales & rural distribution",
+                "CAT aptitude",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "CAT (IIM-A FABM, IIM-L ABM)",
+                "CUET PG (BHU)",
+                "IRMA"
+              ],
+              "typicalLpaRange": "8 - 22 LPA (Agri-input, FMCG & AgriTech)",
+              "preparationTimeMonths": 8,
+              "prepEffort": "High",
+              "prepCost": "INR 5,000 - 20,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "6 - 24 months",
+              "timeline": [
+                {
+                  "stage": "CAT / IRMA Prep",
+                  "duration": "Months 1-6",
+                  "focus": "Target 85-95+ percentile for top ABM/Rural Mgmt institutes"
+                },
+                {
+                  "stage": "Agri-Sector GD/PI",
+                  "duration": "Months 7-8",
+                  "focus": "Discuss FPOs, e-NAM, precision agri, and ITC/Bayer models"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "MANAGE Hyderabad Free Agri-Business Resources",
+                  "searchKeywords": "MANAGE Hyderabad agribusiness training India"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "education-bed",
+          "name": "Education (B.Ed / B.El.Ed / M.Ed)",
+          "level": "UG",
+          "yearOptions": [
+            "Year 1",
+            "Year 2 (Final)",
+            "Graduate"
+          ],
+          "careerPaths": [
+            {
+              "id": "edu-govt-tet",
+              "title": "Government School Teacher (CTET + KVS / NVS / DSSSB / State)",
+              "type": "Government exam",
+              "requiredSkills": [
+                "Child Development & Pedagogy",
+                "NCF 2023 & NEP 2020 alignment",
+                "Subject mastery",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "CTET (Paper 1 & 2)",
+                "State TET (UPTET, REET, MahaTET)",
+                "KVS / NVS / BPSC TRE"
+              ],
+              "typicalLpaRange": "5.5 - 9.5 LPA (7th CPC Pay Level 6-8)",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 1,500 - 8,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "6 - 14 months",
+              "timeline": [
+                {
+                  "stage": "Clear CTET Qualifying Exam",
+                  "duration": "Months 1-3",
+                  "focus": "Score 110+/150 in Child Pedagogy + NCERT subjects"
+                },
+                {
+                  "stage": "KVS / State Recruitment Exam",
+                  "duration": "Months 4-6",
+                  "focus": "Prepare demo teaching lesson + interview"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "DIKSHA & NISHTHA Official Teacher Portals",
+                  "searchKeywords": "DIKSHA NCERT teacher training NEP 2020 modules"
+                },
+                {
+                  "name": "Let's LEARN CTET Pedagogy",
+                  "searchKeywords": "Lets LEARN Himanshi Singh CTET CDP YouTube"
+                }
+              ]
+            },
+            {
+              "id": "edu-edtech-curriculum",
+              "title": "Curriculum Designer, Academic Content & EdTech Educator",
+              "type": "Private job",
+              "requiredSkills": [
+                "Lesson plan & rubric design",
+                "Visual presentation & video teaching",
+                "Assessment writing",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "Demo Class & Sample Lesson Assessment"
+              ],
+              "typicalLpaRange": "4.5 - 11 LPA",
+              "preparationTimeMonths": 3,
+              "prepEffort": "Low",
+              "prepCost": "INR 0",
+              "riskLevel": "Low",
+              "timeToFirstJob": "2 - 4 months",
+              "timeline": [
+                {
+                  "stage": "Record 10-Min Demo Lesson",
+                  "duration": "Month 1",
+                  "focus": "Create an engaging concept video + structured worksheet"
+                },
+                {
+                  "stage": "CBSE/IB Schools & EdTech Drives",
+                  "duration": "Months 2-3",
+                  "focus": "Apply to DPS, Heritage, Allen, PW, Vedantu, Khan Academy India"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "SWAYAM Instructional Design",
+                  "searchKeywords": "SWAYAM instructional design curriculum development"
+                }
+              ]
+            },
+            {
+              "id": "edu-counseling",
+              "title": "School Counselor & Special Education Specialist",
+              "type": "Private job",
+              "requiredSkills": [
+                "Adolescent & learning psychology",
+                "IEP planning",
+                "Empathetic communication",
+                "Field / practical operational discipline",
+                "Stakeholder communication"
+              ],
+              "keyExams": [
+                "RCI Certification (for Special Ed)",
+                "PG Diploma in Guidance & Counseling (NCERT)"
+              ],
+              "typicalLpaRange": "4 - 8.5 LPA",
+              "preparationTimeMonths": 6,
+              "prepEffort": "Moderate",
+              "prepCost": "INR 5,000 - 20,000",
+              "riskLevel": "Low",
+              "timeToFirstJob": "4 - 8 months",
+              "timeline": [
+                {
+                  "stage": "NCERT Counseling / RCI Track",
+                  "duration": "Months 1-4",
+                  "focus": "Apply for NCERT DCGC or RCI-approved special ed modules"
+                },
+                {
+                  "stage": "School Wellness Placements",
+                  "duration": "Months 5-6",
+                  "focus": "CBSE mandates trained counselors across affiliated schools"
+                }
+              ],
+              "freeResources": [
+                {
+                  "name": "NCERT Manodarpan & Counseling Resources",
+                  "searchKeywords": "NCERT Manodarpan school counseling diploma India"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
